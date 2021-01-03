@@ -23,7 +23,11 @@ A Compilation of previously discussed materials and ideas to aid in defining a c
 - [textworld](https://github.com/microsoft/TextWorld): create (speech based) for text-based games, variants
 - remotely connect interfaces as "portals" (as previously suggested by Mike) for remote interaction
 
-## Conceptual options
+## Concept elements
 - interactive: with AI, remote partner, may be delayed/correspondence vs live
 - "guided" interaction through e.g. state machine, rather than "open ended" user/AI interaction
 - elements of surprise: realize over time that the interface is learning about/observing you
+
+
+## Project Concept proposals:
+??
