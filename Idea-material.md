@@ -2,8 +2,10 @@
 A Compilation of previously discussed materials and ideas to aid in defining a clear project concept.
 
 ## Input Modalities
-- text: ([google speech to text](https://cloud.google.com/speech-to-text/) or just keyboard input to start)
+- plain text (keyboard)
+- [(google) speech to text](https://cloud.google.com/speech-to-text/)
 - video/camera
+- motion sensors (I have a [leap motion controller](https://www.ultraleap.com/product/leap-motion-controller/))
 
 ## Display technologies
 - neopixel (rgb, rgbw)
