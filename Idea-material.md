@@ -2,7 +2,7 @@
 A Compilation of previously discussed materials and ideas to aid in defining a clear project concept.
 
 ## Input Modalities
-- text: (google api speech to text or just keyboard)
+- text: ([google speech to text](https://cloud.google.com/speech-to-text/) or just keyboard input to start)
 - video/camera
 
 ## Display technologies
