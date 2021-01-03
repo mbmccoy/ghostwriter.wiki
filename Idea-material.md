@@ -30,4 +30,4 @@ A Compilation of previously discussed materials and ideas to aid in defining a c
 
 
 ## Project Concept proposals:
-??
+(add specific project proposals - concrete ideas to work towards)
