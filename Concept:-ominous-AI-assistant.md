@@ -1,5 +1,5 @@
 # Description
-Meet ~~Alexa~~ Alexei, your new home assistant - he's just like the other AI assistants... mostly.  Except that he's a bit creepier, a bit less friendly.  Maybe it's the Kylo Ren-like voice, or the HAL9000-esque "always watching" vibe; whatever the reason, you get the sense that Alexei's motives are a bit more complex than just a benign assistant.
+Meet ~~Alexa~~ Alexei, your new home assistant - he's just like the other AI assistants... mostly.  Except that he's a bit creepier, a bit less friendly.  Maybe it's the Kylo Ren-like voice, or the HAL9000-esque "always watching" vibe; whatever the reason, you get the sense that Alexei's motives are a bit more complex than just a benign assistant.  This draws from several ideas discussed before.
 
 # Description
 This project is two-pronged: 1) create a genuine (and useful) AI assistant, and 2) make it interesting to interact with.
