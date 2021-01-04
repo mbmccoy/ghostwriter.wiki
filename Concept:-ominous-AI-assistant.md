@@ -1,5 +1,5 @@
 # Description
-Meet ~~Alexa~~ Alexei, your new home assistant - he's just like the other AI assistants... mostly.  Except that he's a bit creepier, a bit less friendly.  Maybe it's the Kylo Ren-like voice, or the HAL9000-esque "always watching" vibe; whatever the reason, you get the sense that Alexei's motives are a bit more complex than just a benign assistant.  This draws from several ideas discussed before.
+Meet ~~Alexa~~ Alexei, your new (soviet?) home assistant - he's just like the other AI assistants... mostly.  Except that he's a bit creepier, a bit less friendly.  Maybe it's the Kylo Ren-like voice, or the HAL9000-esque "always watching" vibe; whatever the reason, you get the sense that Alexei's motives are a bit more complex than just a benign assistant.  This draws from several ideas discussed before.
 
 # Description
 This project is two-pronged: 1) create a genuine (and useful) AI assistant, and 2) make it interesting to interact with.
@@ -22,3 +22,8 @@ Syle examples:
 # Potential difficulties
 - difficult to make "sentience" convincing
 - difficult to actually make useful
+
+
+Some not-so-original Vibe/inspiration:
+- interface examples: [actual hw option](https://www.youtube.com/watch?v=O0GUTVWM4nI), [vibe from blade runner](https://www.engadget.com/2017-10-20-designing-the-technology-of-blade-runner-2049.html)
+- voice examples: [Kylo Ren](https://www.youtube.com/watch?v=YJwSwkrLMD0), [MCP voice (Tron 1982)](https://www.youtube.com/watch?v=T-_Uy_DIwaY)
