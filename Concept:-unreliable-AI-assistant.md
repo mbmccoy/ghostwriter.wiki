@@ -25,5 +25,5 @@ Syle examples:
 
 
 Some not-so-original Vibe/inspiration:
-- interface examples: [actual hw option](https://www.youtube.com/watch?v=O0GUTVWM4nI), [vibe from blade runner](https://www.engadget.com/2017-10-20-designing-the-technology-of-blade-runner-2049.html)
+- interface examples: [retro hw option](https://www.youtube.com/watch?v=O0GUTVWM4nI), [(easier) simulated version](https://github.com/Swordfish90/cool-retro-term), [vibe from blade runner](https://www.engadget.com/2017-10-20-designing-the-technology-of-blade-runner-2049.html)
 - voice examples: [Kylo Ren](https://www.youtube.com/watch?v=YJwSwkrLMD0), [MCP voice (Tron 1982)](https://www.youtube.com/watch?v=T-_Uy_DIwaY)
