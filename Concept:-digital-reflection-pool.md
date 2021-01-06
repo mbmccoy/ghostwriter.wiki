@@ -4,7 +4,7 @@ What would it be like to talk with a digital reflection of yourself?  Reflect on
 # Description
 Upload your personal information - google, gmail, facebook, etc. to create a personal AI chatbot.  Converse with a chatbot trained on your own data for entertainment, remembrance, and self-discovery.  Like others, this project requires both an "intelligent" chat bot and convincing atmosphere for success.
 
-A POC [conversational chat bots](https://pytorch.org/tutorials/beginner/chatbot_tutorial.html) may be a relatively low-lift; there are several blog-level tutorials available.  It is unknown if this would generally be enough data available for an individual to be useful.  Like other ideas, speech/text input with "digital mural" and stylized speech output would make interaction the most engaging.
+A POC [conversational chat bot](https://pytorch.org/tutorials/beginner/chatbot_tutorial.html) may be a relatively low-lift; there are several blog-level tutorials available.  It is unknown if this would generally be enough data available for an individual to be useful.  Like other ideas, speech/text input with "digital mural" and stylized speech output would make interaction the most engaging.
 
 Adjacent ideas/potential value:
 - use personal digital information corpus to predict specifics such as geographic location, habits, or political leanings over time
